@@ -1,15 +1,16 @@
 * http://mbeddr.com/download.html
 
 # mbeddr
-
+* http://mbeddr.com/download.html
 
 ## Draft about external modules
 
 ### Manual Library Import
 
-Right click on a module name, then click New --> c.m.core.modules --> external.
-In this newly created External Module add for example `header: <mosquitto.h>` to resources.
-In your internal module write the External Module name to imports.
+Right click on a module name you are working with, then click _New → com.mbeddr.core.modules → external_.
+In this newly created External Module add the referenced artifact to `resources`. In case of Mosquitto, insert `header: <mosquitto.h>`.
+Finally, add the created external module to imports.
 
-(Mosquitto: In your BuildConfiguration add `-lmosquitto` to compiler options and other necessary things if you need.)
-* http://mbeddr.com/download.html
+### Mosquitto specific settings:
+Add the `-lmosquitto` option to your compiler options under the BuildConfiguration of the solution. Other linked libraries should be added here as well in a similar manner.
+
