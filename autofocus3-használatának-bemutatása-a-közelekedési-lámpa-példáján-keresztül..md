@@ -78,14 +78,14 @@ Itt UML szekvencia diagramra hasonlító módon készíthetünk modellt. Itt ism
 ![](https://github.com/vpeter93/af3/blob/master/images/24.png)
 Átmenetet úgy lehet behúzni, hogy nyomva tartjuk a Ctrl gombot, belekattintunk az egyik objektumba, majd húzzuk az egeret a másikhoz és végül elengedjük az egér gombját, eddigi észrevételem szerint teljesen véletlen, hogy melyik input/output melyik oldalra kerül, áthelyezni nem tudok őket. <br>
 A többi követelmény felvétele<br>
-<div><img src="images/25.png" ></div>
-<div><img src="images/26.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/25.png)
+![](https://github.com/vpeter93/af3/blob/master/images/26.png)
 Ezzel néhány apróságot eltekintve elkészültünk a követelményekkel, most térjünk át a Data dictionary-re.<br>
 Adatszerkezetek és függvények hozzáadása (Data dictionary)<br>
 A Data dictonary-be az oldalsó eszköztárról tudunk elemeket behúzni<br>
-<div><img src="images/27.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/27.png)
 Nem is időzünk itt sokat, a Properties-ben lehet módosítani a függvények visszatérési értékét/paramétereit és minden egyebet. Figyelem a void kulcsszó itt nem használható. Csak visszatérési értékkel rendelkező, állapotváltozót nem módosító függvényeket hozhatunk létre.<br>
-<div><img src="images/28.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/28.png)
 Elkészítjük a modellt, ügyelünk a konzisztens elnevezésekre, hogy tudjunk mindenre hivatkozni.<br>
 
 <h2>A modell elkészítése</h2><br>
@@ -96,7 +96,7 @@ Három komponensből építkezünk:<br>
 <li>Panel</li>
 </ul>
 Hozzuk ezeket létre a Component Architecture-ben, új komponensek hozzáadásával:<br>
-<div><img src="images/m1.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m1.png)
 A properties fülön ezek a komponensek átnevezhetőek, ahogy már a többi modellelemnél is megszokhattuk.<br>
 <div><img src="images/m2.png" ></div>
 Először elkészítjük a komponensek egymáshoz való viszonyát leíró legfelsőbb komponens diagramot.<br>
