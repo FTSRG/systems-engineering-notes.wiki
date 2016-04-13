@@ -98,27 +98,27 @@ Három komponensből építkezünk:<br>
 Hozzuk ezeket létre a Component Architecture-ben, új komponensek hozzáadásával:<br>
 ![](https://github.com/vpeter93/af3/blob/master/images/m1.png)
 A properties fülön ezek a komponensek átnevezhetőek, ahogy már a többi modellelemnél is megszokhattuk.<br>
-<div><img src="images/m2.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m2.png)
 Először elkészítjük a komponensek egymáshoz való viszonyát leíró legfelsőbb komponens diagramot.<br>
 Inputok hozzáadása a modellhez az input karika diagramterületre való behúzásával történik:<br>
-<div><img src="images/m3.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m3.png)
 Az input properties menüjében be tudjuk állítani a típusát és megadhatjuk a nevét is. Típusokból azokat tudjuk használni, amelyeket megadtunk a Data dictionary-ban, vagy választhatunk az int, boolean, double primitív típusok közül.<br>
-<div><img src="images/m4.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m4.png)
 Ahhoz, hogy az inputból átmenetet húzzunk egy komponensbe, le kell nyomni a Ctrl billentyűt és az egér gombját nyomva tartva tudunk nyilat húzni. Ha nem tetszik az input elhelyezkedése a komponensen, akkor egyszerűen arrébb húzhatjuk fogd és vidd módszerrel:<br>
-<div><img src="images/m5.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m5.png)
 Az átmenetnek is tudunk nevet adni a properties részben:
-<div><img src="images/m6.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m6.png)
 Összeraktuk a legfelsőbb komponens diagramot, ne ijedjünk meg az alábbi hibaüzenetttől, az eszköznek igaza van, teddig tényleg gyengén kauzális rendszerünk van, de majd a végén visszatérünk erre:<br>
-<div><img src="images/m7.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m7.png)
 Csináljuk meg a komponensek belsejét is, a Merge komponensben egy állapotdiagram lesz. Húzzuk is be az eszköztárról:<br>
-<div><img src="images/m8.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m8.png)
 Az átmentek őrfeltételeiben hivatkozhatunk a ki és bemeneteinkre és használhatjuk a Data dictionary-ben definiált értékéket is egy-egy enumeration típushoz. Ezek furcsamód függvényhívásszerűen vannak jelölve, alább a Present( ) egy lehetséges értéke a Signal típusnak.<br>
-<div><img src="images/m9.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m9.png)
 A megfelelő átmenetek behúzása után a modell ezen részével nincs több dolgunk, specifikáltuk a Merge komponens működését:<br>
-<div><img src="images/m10.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m10.png)
 A Contoller komponensbe egy újabb komponenst teszünk Behavior néven, melynek a belsejében majd egy állapotgép lesz.
 Elkészült a Behavior, még mindig megkapjuk ugyanazt a hibaüzenetet, ne foglalkozzunk vele:<br>
-<div><img src="images/m11.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m11.png)
 Húzzunk be az eszköztárról egy újabb state automaton-t a Behavioron belülre. Vegyük fel a közlekedési lámpánk állapotait:<br>
 <ul>
     <li>Red</li>
@@ -128,27 +128,27 @@ Húzzunk be az eszköztárról egy újabb state automaton-t a Behavioron belülr
     <li>Init</li>
 </ul>
 Majd menjünk a Data State fülre
-<div><img src="images/m12.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m12.png)
 Itt belső változókat lehet a modellhez hozzáadni. Adjunk is hozzá egy idő(time) int változót az oldalsó Add gombbal:<br>
-<div><img src="images/m13.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m13.png)
 Váltsunk vissza State automaton nézetre, ott ahol a Data State fület választottuk és hozzuk létre a modellt. A time változóra innentől hivatkozhatunk őrfeltételekben és akciókban is.<br>
-<div><img src="images/m14.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m14.png)
 Ügyeljünk az eggyel felsőbb szint elnevezéseire, hogy valóban azokat használjuk-e, az én esetemben elfeledtem egy Outputot átnevezni a Behaviornál és most ezért ír hibát. Ügyeljünk a szóközökre is, ha mindent jól elneveztünk és csak arra hivatkozunk, ami valóban létezik, akkor nem kapunk ilyen hibákat.<br>
-<div><img src="images/m15.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m15.png)
 Ügyeljünk rá, hogy elsőre jó helyre kerüljenek a nyilak és rögtön esztétikus legyen a modell, mert a state automaton-nál hiába próbáljuk átpakolni az elcsúszott inputokat/outputokat a program kissé öntörvényűen értelmezi, hogy hova is tennénk ezeket:<br>
-<div><img src="images/m16.png" ></div>
-<div><img src="images/m17.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m16.png)
+![](https://github.com/vpeter93/af3/blob/master/images/m17.png)
 A program készítői az állapotgép kezdőállapotát +1 kimenetnek látszó karikával jelölték meg, amiből nem jön ki semmi és nem is megy be.<br>
-<div><img src="images/m18.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m18.png)
 Ezzel meg is van a sajnálatosan nem túl szép állapotgép. A ki/bemenetek és átmenete pozícionálásra még nem sikerült rájönni.<br>
-<div><img src="images/m19.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m19.png)
 A következő rész a Panel komponens, ez két külön komponensből fog állni:<br>
 <ul>
     <li>A megjelenítő (Display)</li>
     <li>A HAL(Hardware Abstration Layer)</li>
 </ul>
 Először a komponensek egymáshoz való viszonyát modellezzük le. A hibaüzenetünk még mindig ugyanaz.<br>
-<div><img src="images/m20.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m20.png)
 A HAL belül egy újabb állapotgép lesz, amiben ismét belső változókra lesz szükségünk, amiket a Data State fülön definiálhatunk:<br>
 <div><img src="images/m21.png" ></div>
 <div><img src="images/m22.png" ></div>
