@@ -187,30 +187,30 @@ A platformhoz adjunk hozzá 2 db Generic_ECU-t és egy Generic_Bus-t<br>
 ![](https://github.com/vpeter93/af3/blob/master/images/g04.png)
 Ezek legyenek ECU0, ECU1. A NET egy Generic_Bus, a bemenetei pedig Generic_BusController-ek
 
-<div><img src="images/g05.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g05.png)
 
 Az ECU-knál bemenetet Generic Sensor, kimenetet Generic Actuator néven találunk, ezeket rátehetjük a komponenseinkre. A Controller és Merge net bemenetei Generic_BusController-ek<br>
-<div><img src="images/g06.png" ></div>
-<div><img src="images/g07.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g06.png)
+![](https://github.com/vpeter93/af3/blob/master/images/g07.png)
 Az egyes ki és bementek összerendeléseit a Deployment-ben tudjuk beállítani.<br>
-<div><img src="images/g08.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g08.png)
 Végül összerendeljük a modellbeli ki és bemeneteinket a Sensorokkal,Actuatorokkal,Bus_Controllerekkel.
-<div><img src="images/g09.png" ></div>
-<div><img src="images/g10.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g09.png)
+![](https://github.com/vpeter93/af3/blob/master/images/g10.png)
 A NET és az ECU0, ECU1 portjait fizikailag is kössük össze:<br>
-<div><img src="images/g11.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g11.png)
 Ezzel elkészült a generátormodell. A következő lépés az lesz, hogy C kódot generálunk a modellből.
 Futtassuk jobb egérrel kattintva a Deployment-re a Run Deployment generator parancsot, majd válasszuk ki a projektet, ahova szeretnénk a kódot tenni.<br>
-<div><img src="images/g12.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g12.png)
 Storage nézetbe váltva láthatjuk, hogy mit generált a program:
-<div><img src="images/g13.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g13.png)
 A Modelling nézetre visszatérve futtassuk a Component Architecture Root-on a C kód generátort
-<div><img src="images/g14.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g14.png)
 Az előzőhöz hasonlóan válasszuk ki a projektet, majd Storage nézetben nézzük meg, hogy mi lett belőle:<br>
-<div><img src="images/g15.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g15.png)
 Az így elkészült forráskódot megnyithatjuk kedvenc C fordítónkban, vagy ha szeretnénk helyben megnézni, akkor használjuk a beépített text editort:<br>
-<div><img src="images/g16.png" ></div>
-<div><img src="images/g17.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g16.png)
+![](https://github.com/vpeter93/af3/blob/master/images/g17.png)
 
 
 
