@@ -177,14 +177,14 @@ Ennek segítségével később ellenőrzhetjük, hogy a modellünk megfelel-e az
 <h2>A generátormodell</h2><br>
 Az eddigiekben bemutatott modell természetesen azért készült, hogy később ellenőrzött programkód legyen belőle. Ehhez nyújt segítséget nekünk a generátormodell.<br>
 Először készítsünk egy új projektet. A Data dictionary és a Component Architecture Root tartalmát minden további nélkül átmásolhatjuk a generátormodellbe. Ezt egyszerűen jobbegér kattintással, majd Copy-val megtehetjük.<br>
-<div><img src="images/g01.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g01.png)
 Itt már csak a Merge és Controller komponensekre lesz szükségünk, a Display a modell szimulációja miatt kellett csak. A Panelt a generátormodellből törölhetjük.  A buttonB bemenethez viszont adjunk a modellhez még egy bemenetet, hisz ez eredetileg a Display-ből jött.<br>
-<div><img src="images/g011.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g011.png)
 A következő lépés egy Platform architecture és egy Deployment hozzáadása lesz:<br>
-<div><img src="images/g02.png" ></div>
-<div><img src="images/g03.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g02.png)
+![](https://github.com/vpeter93/af3/blob/master/images/g03.png)
 A platformhoz adjunk hozzá 2 db Generic_ECU-t és egy Generic_Bus-t<br>
-<div><img src="images/g04.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/g04.png)
 Ezek legyenek ECU0, ECU1. A NET egy Generic_Bus, a bemenetei pedig Generic_BusController-ek
 
 <div><img src="images/g05.png" ></div>
