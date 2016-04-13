@@ -10,15 +10,15 @@ Majd hozzuk létre a projektünk legfontosabb részeit: követelmények, Kompons
 A létrejött projekt részeket könnyedén átnevezhetjük, ha jobb egérrel kattintunk rájuk és a rename-re kattintunk. Legalábbis elméletben. Ez a követelmények résznél még működött, de a Component-Architecture-t sehogy sem engedte átnevezni, bármit is írtam be.<br>
 <h2>Követelmények</h2><br>
 Most foglalkozzunk a követelmények résszel, hozzáadunk az előbb is működő jobb gombos módszerrel egy Glossaryt, Requirement Sources-t és egy Requirements-et.<br>
-<div><img src="images/5.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/5.png)
 Glossary Entry-k felvétele:<br>
-<div><img src="images/6.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/6.png)
 Át is nevezhetőek a létrehozott dolgok.<br>
 Most töltsük meg a glossaryt tartalommal.<br>
 Kitöltjük a Controller definíciját<br>
-<div><img src="images/7.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/7.png)
 A Traffic entry definícióját is kitöltjük<br>
-<div><img src="images/8.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/8.png)
 Ha minden igaz, akkor ezzel meg is vagyunk az entrykkel.<br>
 Most adjuk meg a requirement sources-nál a követelmények forrásait<br>
 A követelmények forrásai lehetnek:<br>
@@ -27,7 +27,7 @@ A követelmények forrásai lehetnek:<br>
     <li>külső rendszerekből (external system)</li>
     <li>dokumentumokból (document)</li>
 </ul>
-<div><img src="images/9.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/9.png)
 Esetünkben három külső rendszer van:<br>
 <ul>
     <li>gyalogos lámpa(pedestrian light)</li>
@@ -36,11 +36,11 @@ Esetünkben három külső rendszer van:<br>
 </ul>
 Az ISO 26262 szabvány adja a funkcionális követelményeinket, ezt document típussal vesszük fel.<br>
 A general fülön el tudjuk nevezni és megadjuk a leírását<br>
-<div><img src="images/10.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/10.png)
 A Files fülön akár csatolhatjuk is a dokumentumot, én most be fogom linkelni a szabványt:<br>
-<div><img src="images/11.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/11.png)
 A leírását és a verzióját is megadhatjuk<br>
-<div><img src="images/12.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/12.png)
 Mivel a szabvány három részben van fent a weben, ezért mindhárom linket megadjuk:<br>
 A link utólag is szerkeszthető, viszont akkor írhatjuk újra a description és a version részt is, mert a program automatán<br> kitörli ezeket.<br>
 Most következzenek az érdekelt felek:<br>
@@ -50,21 +50,21 @@ Most következzenek az érdekelt felek:<br>
 </ul>
 Stakeholder típussal hozom őket létre:<br>
 Kitöltjük a definíció részeket. Szinonimákat is adhatunk meg egyes dolgokra, a gyalogosra adtunk is<br>
-<div><img src="images/13.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/13.png)
 Ezzel megvannak a követelmények forrásai is<br>
-<div><img src="images/14.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/14.png)
 A követelmények:<br>
 Létrehozhatunk package-eket, hogy egységbe zárjunk egyes követelményeket. Megadhatunk use-case-eket is, amelyek felhasználói esetek<br>
-<div><img src="images/15.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/15.png)
 Létre is hozunk két package-et, egyet a követelményeknek, egyet a use case-eknek:<br>
-<div><img src="images/16.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/16.png)
 Először a Use Cases Package-ben dolgozzuk ki a use case-t<br>
 A use case tulajdonságainak nagy része egyszerűen beírható Az actor felvitelét mutatja az alábbi kép:<br>
-<div><img src="images/17.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/17.png)
 Észrevesszük, hogy Inputokat outputokat nem lehet még a modell nélkül ide beírni, ezekre még visszatérek.<br>
 A use case-hez felvehetünk scenariokat is, ezek különféle lefutásai ugyanannak a use case-nek, itt definiálhatjuk, hogy mi egy hibás lefutás vagy egy sikeres.<br>
 felvettem a Failure scenario-t a use case-ek között, itt adjuk meg, hogy mit kell tenni vészhelyzet esetén<br>
-<div><img src="images/18.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/18.png)
 Készítek még egy use case-et „ Activate traffic light to 'red' and pedestrian light to 'go'” néven, ez sikeres scenario<br>
 <div><img src="images/19.png" ></div>
 <div><img src="images/20.png" ></div>
