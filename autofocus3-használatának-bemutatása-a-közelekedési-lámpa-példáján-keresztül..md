@@ -150,28 +150,28 @@ A következő rész a Panel komponens, ez két külön komponensből fog állni:
 Először a komponensek egymáshoz való viszonyát modellezzük le. A hibaüzenetünk még mindig ugyanaz.<br>
 ![](https://github.com/vpeter93/af3/blob/master/images/m20.png)
 A HAL belül egy újabb állapotgép lesz, amiben ismét belső változókra lesz szükségünk, amiket a Data State fülön definiálhatunk:<br>
-<div><img src="images/m21.png" ></div>
-<div><img src="images/m22.png" ></div>
-<div><img src="images/m23.png" ></div>
-<div><img src="images/m24.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m21.png)
+![](https://github.com/vpeter93/af3/blob/master/images/m22.png)
+![](https://github.com/vpeter93/af3/blob/master/images/m23.png)
+![](https://github.com/vpeter93/af3/blob/master/images/m24.png)
 Ha az eggyel feljebbi szinten mindent tisztességesen elneveztünk, akkor itt semmi hibát nem kaphatunk.
 Csináljuk most meg a megjelenítésért felelős Display komponenst. Ennek a belsejében egy operator panel lesz.<br>
-<div><img src="images/m25.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m25.png)
 Helyezhetünk bele nyomógombot:
-<div><img src="images/m26.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m26.png)
 És címkéket is:
-<div><img src="images/m27.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m27.png)
 És persze lámpákat:
-<div><img src="images/m28.png" ></div>
-<div><img src="images/m29.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m28.png)
+![](https://github.com/vpeter93/af3/blob/master/images/m29.png)
 Végül kezdjünk valamit a hibaüzenettel, ami végig velünk volt modellezés közben:
-<div><img src="images/m30.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m30.png)
 A hibaüzenetre a megoldás annyi, hogy a Controller Behavior-jánál beállítjuk erősen kauzálisra rendszert és utána már nem szól, hogy gyengén kauzális.
-<div><img src="images/m31.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/m31.png)
 Ezzel el is készült a modell.<br>
 Miután a modell elkészült a use case-hez köthetünk egyes modellelemeket, ezt a use case beállításai között tehetjük meg:<br>
-<div><img src="images/29.png" ></div>
-<div><img src="images/30.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/29.png)
+![](https://github.com/vpeter93/af3/blob/master/images/30.png)
 Ennek segítségével később ellenőrzhetjük, hogy a modellünk megfelel-e az előzetesen felállított követelményeknek.
 
 <h2>A generátormodell</h2><br>
