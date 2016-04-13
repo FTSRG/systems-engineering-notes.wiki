@@ -4,9 +4,9 @@ Nyissuk meg az autofocust<br>
 Kattintsunk a File-> New AF3-Project-ra<br>
 ![](https://github.com/vpeter93/af3/blob/master/images/1.png)
 Majd hozzuk létre a projektünk legfontosabb részeit: követelmények, Komponsek és adatok<br>
-https://github.com/vpeter93/af3/blob/master/images/2.png
-https://github.com/vpeter93/af3/blob/master/images/3.png
-https://github.com/vpeter93/af3/blob/master/images/4.png
+![](https://github.com/vpeter93/af3/blob/master/images/2.png)
+![](https://github.com/vpeter93/af3/blob/master/images/3.png)
+![](https://github.com/vpeter93/af3/blob/master/images/4.png)
 A létrejött projekt részeket könnyedén átnevezhetjük, ha jobb egérrel kattintunk rájuk és a rename-re kattintunk. Legalábbis elméletben. Ez a követelmények résznél még működött, de a Component-Architecture-t sehogy sem engedte átnevezni, bármit is írtam be.<br>
 <h2>Követelmények</h2><br>
 Most foglalkozzunk a követelmények résszel, hozzáadunk az előbb is működő jobb gombos módszerrel egy Glossaryt, Requirement Sources-t és egy Requirements-et.<br>
