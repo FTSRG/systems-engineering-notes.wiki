@@ -66,16 +66,16 @@ A use case-hez felvehetünk scenariokat is, ezek különféle lefutásai ugyanan
 felvettem a Failure scenario-t a use case-ek között, itt adjuk meg, hogy mit kell tenni vészhelyzet esetén<br>
 ![](https://github.com/vpeter93/af3/blob/master/images/18.png)
 Készítek még egy use case-et „ Activate traffic light to 'red' and pedestrian light to 'go'” néven, ez sikeres scenario<br>
-<div><img src="images/19.png" ></div>
-<div><img src="images/20.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/19.png)
+![](https://github.com/vpeter93/af3/blob/master/images/20.png)
 Actort véletlenül se próbáljunk meg dupla kattintással adni a use case-hez, az kiveszi az actorok listájából.<br>
 A Branch részben meg tudjuk adni, hogy az adott jelenséget produkálja a rendszer, akkor az előző use case-ekből hova is ugorjon a végrehajtás.<br>
-<div><img src="images/21.png" ></div>
-<div><img src="images/22.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/21.png)
+![](https://github.com/vpeter93/af3/blob/master/images/22.png)
 Menjünk tovább az előzőleg létrehozott MSC specification-re, eddig nem tudtuk átnevezni, de ha adunk hozzá MSC-ket erre is képesek leszünk<br>
-<div><img src="images/23.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/23.png)
 Itt UML szekvencia diagramra hasonlító módon készíthetünk modellt. Itt ismét gondom akadt az inputok és outputok esztétikus elhelyezésével, mindegyik fordítva áll, mint ahogy akartam.<br>
-<div><img src="images/24.png" ></div>
+![](https://github.com/vpeter93/af3/blob/master/images/24.png)
 Átmenetet úgy lehet behúzni, hogy nyomva tartjuk a Ctrl gombot, belekattintunk az egyik objektumba, majd húzzuk az egeret a másikhoz és végül elengedjük az egér gombját, eddigi észrevételem szerint teljesen véletlen, hogy melyik input/output melyik oldalra kerül, áthelyezni nem tudok őket. <br>
 A többi követelmény felvétele<br>
 <div><img src="images/25.png" ></div>
