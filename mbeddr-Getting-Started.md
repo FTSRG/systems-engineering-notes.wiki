@@ -37,7 +37,7 @@ Version 1.0 RC1: https://github.com/mbeddr/mbeddr.core/releases/tag/1.0-RC1
 
 **Operating system**
 
-Ubuntu 15.10
+Ubuntu 15.10: http://releases.ubuntu.com/15.10/
 
 ## Step-by-step
 
