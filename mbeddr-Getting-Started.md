@@ -4,18 +4,18 @@ From mbeddr.com:
 
 mbeddr's features:
 * Cleaned Up C99 [[Link](http://vimeo.com/78355549)]
-* Reporting and Logging
-* Testing
-* Physical Units
-* State Machines
-* Interfaces and Components
-* Requirements, Tracing and Docs
-* Product Line Variability
-* Formal Verification
-* Execution and Debugging
-* IDE Support
-* Decision Tables
-* Version Control
+* Reporting and Logging [[Link](http://vimeo.com/78356462)]
+* Testing [[Link](http://vimeo.com/78359909)]
+* Physical Units [[Link](http://vimeo.com/78411489)]
+* State Machines [[Link](http://vimeo.com/78412221)]
+* Interfaces and Components [[Link](http://vimeo.com/78414498)]
+* Requirements, Tracing and Docs [[Link](http://vimeo.com/78415217)]
+* Product Line Variability [[Link](http://vimeo.com/78416925)]
+* Formal Verification [[Link](http://vimeo.com/78422792)]
+* Execution and Debugging [[Link](http://vimeo.com/78523151)]
+* IDE Support [[Link](http://vimeo.com/78401971)]
+* Decision Tables [[Link](https://www.youtube.com/watch?v=Pe34U9QuhXA)]
+* Version Control [[Link](http://vimeo.com/78402528)]
 
 mbeddr download page: http://mbeddr.com/download.html
 
