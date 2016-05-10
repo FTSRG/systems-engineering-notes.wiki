@@ -1,4 +1,6 @@
-# mbeddr
+# About mbeddr
+From mbeddr.com:
+> mbeddr is a set of integrated and extensible languages for embedded software engineering, plus an IDE. It supports implementation, testing, verification and process aspects. It integrates with command-line build tools and integration servers, as well as file-based version control systems.
 * http://mbeddr.com/download.html
 
 ## Draft about external modules
@@ -11,4 +13,3 @@ Finally, add the created external module to imports.
 
 ### Mosquitto specific settings:
 Add the `-lmosquitto` option to your compiler options under the BuildConfiguration of the solution. Other linked libraries should be added here as well in a similar manner.
-
