@@ -37,6 +37,8 @@ Version 1.0 RC1: https://github.com/mbeddr/mbeddr.core/releases/tag/1.0-RC1
 
 ## Step-by-step
 
+### Create your first project
+
 ## Draft about external modules
 
 ### Manual Library Import
