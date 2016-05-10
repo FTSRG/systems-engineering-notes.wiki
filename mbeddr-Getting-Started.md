@@ -35,6 +35,10 @@ Version 3.2.3: https://confluence.jetbrains.com/display/MPS/JetBrains+MPS+3.2+Do
 
 Version 1.0 RC1: https://github.com/mbeddr/mbeddr.core/releases/tag/1.0-RC1
 
+**Operating system**
+
+Ubuntu 15.10
+
 ## Step-by-step
 
 ### Create your first project
