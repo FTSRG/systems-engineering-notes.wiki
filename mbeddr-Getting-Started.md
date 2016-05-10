@@ -1,5 +1,3 @@
-* http://mbeddr.com/download.html
-
 # mbeddr
 * http://mbeddr.com/download.html
 
