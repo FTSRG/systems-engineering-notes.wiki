@@ -1,4 +1,6 @@
-# About mbeddr
+# Introduction to mbeddr
+
+## About mbeddr
 From mbeddr.com:
 > mbeddr is a set of integrated and extensible languages for embedded software engineering, plus an IDE. It supports implementation, testing, verification and process aspects. It integrates with command-line build tools and integration servers, as well as file-based version control systems.
 
@@ -18,6 +20,22 @@ mbeddr's features:
 * Version Control [[Link](http://vimeo.com/78402528)]
 
 mbeddr download page: http://mbeddr.com/download.html
+
+## Prerequisites
+http://mbeddr.com/download.html#RequiredToolsAndVersions
+
+## Used versions
+I used these old versions because of compatibility issues.
+
+**JetBrains MPS**
+
+Version 3.2.3: https://confluence.jetbrains.com/display/MPS/JetBrains+MPS+3.2+Download+Page
+
+**mbeddr**
+
+Version 1.0 RC1: https://github.com/mbeddr/mbeddr.core/releases/tag/1.0-RC1
+
+## Step-by-step
 
 ## Draft about external modules
 
