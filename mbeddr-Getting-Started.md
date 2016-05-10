@@ -3,7 +3,7 @@ From mbeddr.com:
 > mbeddr is a set of integrated and extensible languages for embedded software engineering, plus an IDE. It supports implementation, testing, verification and process aspects. It integrates with command-line build tools and integration servers, as well as file-based version control systems.
 
 mbeddr's features:
-* Cleaned Up C99[Link](http://vimeo.com/78355549)
+* Cleaned Up C99 [[Link]](http://vimeo.com/78355549)
 * Reporting and Logging
 * Testing
 * Physical Units
