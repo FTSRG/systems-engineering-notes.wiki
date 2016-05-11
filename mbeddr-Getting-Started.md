@@ -62,6 +62,8 @@ Finally generate a simple _Hello World_ by _Code → Wizards → Create Hello Wo
 
 ![Hello World](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/create_hello_world_from_wizard.PNG)
 
+### How to use decision table
+
 ## Draft about external modules
 
 ### Manual Library Import
