@@ -58,6 +58,10 @@ After that on the _Used Languages_ tab add the _com.mbeddr.core_ devkit.
 
 ![Add DevKit](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/add_devkit.PNG)
 
+Finally generate a simple _Hello World_ by _Code → Wizards → Create Hello World_.
+
+![Hello World](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/create_hello_world_from_wizard.PNG)
+
 ## Draft about external modules
 
 ### Manual Library Import
