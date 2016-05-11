@@ -72,3 +72,5 @@ Finally, add the created external module to imports.
 
 ### Mosquitto specific settings:
 Add the `-lmosquitto` option to your compiler options under the BuildConfiguration of the solution. Other linked libraries should be added here as well in a similar manner.
+
+mbeddr does not generate the compiler command in the right order, so you need to compile your project by hand in a terminal.
