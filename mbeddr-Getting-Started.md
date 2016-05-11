@@ -54,6 +54,10 @@ Add a name to your model:
 
 ![Model Name](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/model_name.PNG)
 
+After that on the _Used Languages_ tab add the _com.mbeddr.core_ devkit.
+
+![Add DevKit](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/add_devkit.PNG)
+
 ## Draft about external modules
 
 ### Manual Library Import
