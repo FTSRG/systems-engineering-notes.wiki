@@ -44,7 +44,7 @@ Ubuntu 15.10: http://releases.ubuntu.com/15.10/
 ### Create your first project
 Create a New Project by _File → New Project..._ then select _Solution Project_ and add a name to your project and your solution name too.
 
-
+![New Project](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/new_project.PNG)
 
 ## Draft about external modules
 
