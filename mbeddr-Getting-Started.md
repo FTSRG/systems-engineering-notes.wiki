@@ -46,7 +46,7 @@ Create a New Project by _File → New Project..._ then select _Solution Project_
 
 ![New Project](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/new_project.PNG)
 
-Add a new model to the solution by right clicking on the solution and _New → Model_.
+Add a new model to the solution by right clicking on the solution name and _New → Model_.
 
 ![New Model](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/new_model.PNG)
 
