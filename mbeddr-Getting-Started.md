@@ -50,6 +50,10 @@ Add a new model to the solution by right clicking on the solution name and choos
 
 ![New Model](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/new_model.PNG)
 
+Add a name to your model:
+
+![Model Name](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/model_name.PNG)
+
 ## Draft about external modules
 
 ### Manual Library Import
