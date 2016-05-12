@@ -44,29 +44,29 @@ Ubuntu 15.10: http://releases.ubuntu.com/15.10/
 ### Create your first project
 Create a New Project by _File → New Project..._ then select _Solution Project_ and add a name to your project and your solution name too.
 
-![New Project](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/new_project.PNG)
+![New Project](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/new_project.png)
 
 Add a new model to the solution by right clicking on the solution name and choose _New → Model_.
 
-![New Model](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/new_model.PNG)
+![New Model](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/new_model.png)
 
 Add a name to your model:
 
-![Model Name](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/model_name.PNG)
+![Model Name](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/model_name.png)
 
 After that on the _Used Languages_ tab add the _com.mbeddr.core_ devkit.
 
-![Add DevKit](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/add_devkit.PNG)
+![Add DevKit](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/add_devkit.png)
 
 Finally generate a simple _Hello World_ by _Code → Wizards → Create Hello World_.
 
-![Hello World](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/create_hello_world_from_wizard.PNG)
+![Hello World](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/create_hello_world_from_wizard.png)
 
 ### How to use decision tables
 
 In this example I use a simplified darts game:
 
-![Darts](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/darts.PNG)
+![Darts](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/darts.png)
 
 
 ## Draft about external modules
