@@ -5,19 +5,19 @@ From [mbeddr.com](http://mbeddr.com):
 > mbeddr is a set of integrated and extensible languages for embedded software engineering, plus an IDE. It supports implementation, testing, verification and process aspects. It integrates with command-line build tools and integration servers, as well as file-based version control systems.
 
 mbeddr's features:
-* Cleaned Up C99 [[Link](http://vimeo.com/78355549)]
-* Reporting and Logging [[Link](http://vimeo.com/78356462)]
-* Testing [[Link](http://vimeo.com/78359909)]
-* Physical Units [[Link](http://vimeo.com/78411489)]
-* State Machines [[Link](http://vimeo.com/78412221)]
-* Interfaces and Components [[Link](http://vimeo.com/78414498)]
-* Requirements, Tracing and Docs [[Link](http://vimeo.com/78415217)]
-* Product Line Variability [[Link](http://vimeo.com/78416925)]
-* Formal Verification [[Link](http://vimeo.com/78422792)]
-* Execution and Debugging [[Link](http://vimeo.com/78523151)]
-* IDE Support [[Link](http://vimeo.com/78401971)]
-* Decision Tables [[Link](https://www.youtube.com/watch?v=Pe34U9QuhXA)]
-* Version Control [[Link](http://vimeo.com/78402528)]
+* [Cleaned Up C99](http://vimeo.com/78355549)
+* [Reporting and Logging](http://vimeo.com/78356462)
+* [Testing](http://vimeo.com/78359909)
+* [Physical Units](http://vimeo.com/78411489)
+* [State Machines](http://vimeo.com/78412221)
+* [Interfaces and Components](http://vimeo.com/78414498)
+* [Requirements, Tracing and Docs](http://vimeo.com/78415217)
+* [Product Line Variability](http://vimeo.com/78416925)
+* [Formal Verification](http://vimeo.com/78422792)
+* [Execution and Debugging](http://vimeo.com/78523151)
+* [IDE Support](http://vimeo.com/78401971)
+* [Decision Tables](https://www.youtube.com/watch?v=Pe34U9QuhXA)
+* [Version Control](http://vimeo.com/78402528)
 
 mbeddr download page: http://mbeddr.com/download.html
 
