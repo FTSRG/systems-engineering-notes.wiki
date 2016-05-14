@@ -64,9 +64,13 @@ Finally generate a simple _Hello World_ by _Code → Wizards → Create Hello Wo
 
 ### How to use decision tables
 
-In this example I use a simplified darts game:
+[ExampleProject](https://github.com/FTSRG/systems-engineering-notes/tree/master/bea-balazs/ExampleProject)
+
+In this example I use a simplified darts game and the previous project:
 
 ![Darts](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/darts.png)
+
+Simplified dartboard for the sample project
 
 
 ## Draft about external modules
