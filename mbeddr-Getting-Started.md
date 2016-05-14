@@ -81,7 +81,7 @@ The result:
 
 ![Dectab result](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/decision_table_application_result.png)
 
-## Draft about external modules
+## About external modules
 
 ### Manual Library Import
 
