@@ -73,6 +73,14 @@ In this example I use a simplified darts game and the previous project.
 Simplified dartboard for the sample project
 
 
+To run the application right click on main and choose _Run_. See the image below.
+
+![Run dectab application](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/run_dectab.png)
+
+The result:
+
+![Dectab result](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/decision_table_application_result.png)
+
 ## Draft about external modules
 
 ### Manual Library Import
