@@ -81,6 +81,12 @@ The result:
 
 ![Dectab result](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/decision_table_application_result.png)
 
+To add a decision table to an Implementation Module simply type `dectab` in a function. It gives you an empty decision table with two columns and two rows.
+
+![empty decision table](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/empty_decision_table.png)
+
+Decision table's return value depends on which column and row expression is true. If none of them is, then it returns with the value defined on the otherwise branch.
+
 ## About external modules
 
 ### Manual Library Import
