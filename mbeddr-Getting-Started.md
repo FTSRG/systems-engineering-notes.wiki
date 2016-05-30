@@ -87,6 +87,46 @@ To add a decision table to an Implementation Module simply type `dectab` in a fu
 
 Decision table's return value depends on which column and row expression is true. If none of them is, then it returns with the value defined on the otherwise branch.
 
+### How to use state machines
+
+This time we'll have a look at a state machine. For this we create a new project, with a new solution, but we have to use the _com.mbeddr.statemachines_ devkit. To add a devkit to an existing solution, rightclick on it in the logical view, and select `Model Properties`. Then the familiar window will pop up that you saw at the begining of this tutorial. On the _Used Languages_ tab add the _com.mbeddr.statemachines_ devkit.
+
+After you have your solution, create a module, with a main function in it (type `main`). Outside the main function we type `statemachine`, and the mbeddr creates a skeleton for us:
+
+![State machine skeleton](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_initial.png)
+
+The state machine I created looks like this:
+
+![My state machine diagram](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_diagram.png)
+
+This diagram is created of my state machine by mbeddr. You can do this with your own state machine by clicking on it's name (selecting it) and after a right click you select _Visualize... → statechart_.
+
+Here is the code of my state machine:
+
+![My state machine code](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_code.png)
+
+My state machine is called Process, and it supposed to simulate the life of a process inside an operating system. It is not a complicated state machine. From the second row you can see our events. These are _in_ events since the state machine receives them. We can write _out_ events, so the state machine can trigger it. After the events we can see a local variable - in this case it's a counter that counts the switched between states. The rest of the code is the list of the states, and their behaviour.
+
+Inside a state we can write _entry_ points, _exit_ points, and we can handle the events (the lines starting with `on`). Inside the square brackets we can write boolean expressions that can use the state machine's local variables, global variables or the variables passed as a parameter for the event. If this expression is true, the state machine changes it's state to the one given after the arrow. The braces after the state are optional, we can write further things inside those like calling a function (like _entry_ points or _exit_ points).
+
+Let's have a look at our main function now:
+
+![My main function](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_main.png)
+
+First of all we create an instance of our state machine, and in the second row we initialize it. The other rows just trigger the different events.
+
+Thanks to the projectional editor, we can view our state machine in different forms. On the top toolbar click _Projection_, and then you can select if you'd like to see your state machine textually, as table or graphically.
+
+![Projection](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_projection.png)
+
+Here is my state machine graphically:
+
+![My state machine graphically](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_graphical.png)
+
+And as table:
+
+![My state machine as table](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_table.png)
+
 ## About external modules
 
 ### Manual Library Import
