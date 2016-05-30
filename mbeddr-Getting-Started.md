@@ -103,7 +103,7 @@ This diagram is created by mbeddr. You can do this with your own state machine b
 
 Here is the code of my state machine:
 
-![My state machine code](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine__code.png)
+![My state machine code](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_code.png)
 
 My state machine is called Process, and it's supposed to simulate the life of a process inside an operating system. It is not a complicated state machine. From the second row you can see our events. These are _in_ events since the state machine receives them. We can write _out_ events, so the state machine can trigger them. After the events we can see a local variable - in this case it's a counter that counts the switches between states. The rest of the code is the list of the states, and their behaviour.
 
