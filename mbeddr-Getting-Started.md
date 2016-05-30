@@ -95,11 +95,11 @@ After you have your solution, create a module, with a main function in it (type 
 
 ![State machine skeleton](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_initial.png)
 
-The state machine I created looks like this:
+The diagram of the state machine I created looks like this:
 
 ![My state machine diagram](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_diagram.png)
 
-This diagram is created of my state machine by mbeddr. You can do this with your own state machine by clicking on it's name (selecting it) and after a right click you select _Visualize... → statechart_.
+This diagram is created by mbeddr. You can do this with your own state machine by clicking on it's name (selecting it) and after a right click you select _Visualize... → statechart_.
 
 Here is the code of my state machine:
 
