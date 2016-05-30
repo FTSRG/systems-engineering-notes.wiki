@@ -89,7 +89,7 @@ Decision table's return value depends on which column and row expression is true
 
 ### How to use state machines
 
-This time we'll have a look at a state machine. For this we create a new project, with a new solution, but we have to use the _com.mbeddr.statemachines_ devkit. To add a devkit to an existing solution, rightclick on it in the logical view, and select `Model Properties`. Then the familiar window will pop up that you saw at the begining of this tutorial. On the _Used Languages_ tab add the _com.mbeddr.statemachines_ devkit.
+This time we'll have a look at a state machine. For this we create a new project, with a new solution, but we have to use the _com.mbeddr.statemachines_ devkit. To add a devkit to an existing solution, rightclick on it in the logical view, and select _Model Properties_. Then the familiar window will pop up that you saw at the begining of this tutorial. On the _Used Languages_ tab add the _com.mbeddr.statemachines_ devkit.
 
 After you have your solution, create a module, with a main function in it (type `main`). Outside the main function we type `statemachine`, and the mbeddr creates a skeleton for us:
 
