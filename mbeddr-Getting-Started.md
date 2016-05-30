@@ -123,9 +123,11 @@ Here is my state machine graphically:
 
 ![My state machine graphically](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_graphical.png)
 
-And as table:
+And as a table:
 
 ![My state machine as table](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_table.png)
+
+_This tutorial about state machines will probably be extended, and the project will be available just like the decision table project_
 
 ## About external modules
 
