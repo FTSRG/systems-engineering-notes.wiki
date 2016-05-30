@@ -105,7 +105,7 @@ Here is the code of my state machine:
 
 ![My state machine code](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine__code.png)
 
-My state machine is called Process, and it's supposed to simulate the life of a process inside an operating system. It is not a complicated state machine. From the second row you can see our events. These are _in_ events since the state machine receives them. We can write _out_ events, so the state machine can trigger them. After the events we can see a local variable - in this case it's a counter that counts the switched between states. The rest of the code is the list of the states, and their behaviour.
+My state machine is called Process, and it's supposed to simulate the life of a process inside an operating system. It is not a complicated state machine. From the second row you can see our events. These are _in_ events since the state machine receives them. We can write _out_ events, so the state machine can trigger them. After the events we can see a local variable - in this case it's a counter that counts the switches between states. The rest of the code is the list of the states, and their behaviour.
 
 Inside a state we can write _entry_ points, _exit_ points, and we can handle the events (the lines starting with `on`). Inside the square brackets we can write boolean expressions that can use the state machine's local variables, global variables or the variables passed as a parameter for the event. If this expression is true, the state machine changes it's state to the one given after the arrow. The braces after the state are optional, we can write further things inside those like calling a function (like _entry_ points or _exit_ points).
 
