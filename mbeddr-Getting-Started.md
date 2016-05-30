@@ -97,7 +97,7 @@ After you have your solution, create a module, with a main function in it (type 
 
 The diagram of the state machine I created looks like this:
 
-![My state machine diagram](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_diagram.png)
+![My state machine diagram](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_diagram2.png)
 
 This diagram is created by mbeddr. You can do this with your own state machine by clicking on it's name (selecting it) and after a right click you select _Visualize... → statechart_.
 
