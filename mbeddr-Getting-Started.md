@@ -97,13 +97,13 @@ After you have your solution, create a module, with a main function in it (type 
 
 The diagram of the state machine I created looks like this:
 
-![My state machine diagram](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_diagram2.png)
+![My state machine diagram](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_diagram3.png)
 
 This diagram is created by mbeddr. You can do this with your own state machine by clicking on it's name (selecting it) and after a right click you select _Visualize... → statechart_.
 
 Here is the code of my state machine:
 
-![My state machine code](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_code.png)
+![My state machine code](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_code2.png)
 
 My state machine is called _Process_, and it's supposed to simulate the life of a process inside an operating system. It is not a complicated state machine. From the second row you can see our events. These are _in_ events since the state machine receives them. We can write _out_ events, so the state machine can trigger them. After the events we can see a local variable - in this case it's a counter that counts the switches between states. The rest of the code is the list of the states, and their behaviour.
 
@@ -111,7 +111,7 @@ Inside a state we can write _entry_ points, _exit_ points, and we can handle the
 
 Let's have a look at our main function now:
 
-![My main function](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_main.png)
+![My main function](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_main2.png)
 
 First of all we create an instance of our state machine, and in the second row we initialize it. The other rows just trigger the different events.
 
@@ -121,11 +121,11 @@ Thanks to the projectional editor, we can view our state machine in different fo
 
 Here is my state machine graphically:
 
-![My state machine graphically](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_graphical.png)
+![My state machine graphically](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_graphical2.png)
 
 And as a table:
 
-![My state machine as table](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_table.png)
+![My state machine as table](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_table2.png)
 
 _This tutorial about state machines will probably be extended, and the project will be available just like the decision table project_
 
