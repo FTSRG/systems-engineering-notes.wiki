@@ -127,6 +127,10 @@ And as a table:
 
 ![My state machine as table](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_table2.png)
 
+After running the program (rightclick on _main_ and select _Run_), we get the output we expect:
+
+![Statemachine program output](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_output.png)
+
 _This tutorial about state machines will probably be extended, and the project will be available just like the decision table project_
 
 ## About external modules
