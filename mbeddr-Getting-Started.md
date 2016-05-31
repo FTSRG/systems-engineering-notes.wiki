@@ -91,7 +91,7 @@ Decision table's return value depends on which column and row expression is true
 
 This time we'll have a look at a state machine. For this, create a new HelloWorld project using the wizard shown above. In this project we have to use the _com.mbeddr.statemachines_ devkit with the _com.mbeddr.core_ devkit. To add a devkit to an existing solution, rightclick on it in the logical view, and select _Model Properties_. Then the familiar window will pop up that you saw at the begining of this tutorial. On the _Used Languages_ tab add the _com.mbeddr.statemachines_ devkit.
 
-After you have your solution, create a module, with a main function in it (type `main`). Outside the main function type `statemachine`, and the mbeddr creates a skeleton for you:
+After you have your solution with the devkits selected, type `statemachine` outside of any function, and the mbeddr creates a skeleton for you:
 
 ![State machine skeleton](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_initial.png)
 
