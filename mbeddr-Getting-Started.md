@@ -117,7 +117,7 @@ Let's have a look at our main function now:
 
 First of all we create an instance of our state machine, and in the second row we initialize it. The other rows just trigger the different events.
 
-Thanks to the projectional editor, we can view our state machine in different forms. On the top toolbar click _Projection_, and then you can select if you'd like to see your state machine textually, as table or graphically. While writing this tutorial, I'm using [MPS 3.3.4](https://confluence.jetbrains.com/display/MPS/JetBrains+MPS+3.3+Download+Page)(currently the 3.3.5 version is available as far as I can tell) and the [71th nightly build of mbeddr](https://github.com/mbeddr/mbeddr.core/releases)(com.mbeddr.allInOne.zip). If you use a different version of mbeddr, you may not find this _Projection_ menu or you may find it as _View_ menu.
+Thanks to the projectional editor, we can view our state machine in different forms. On the top toolbar click _Projection_, and then you can select if you'd like to see your state machine textually, as table or graphically. While writing this tutorial, I'm using [MPS 3.3.4](https://confluence.jetbrains.com/display/MPS/JetBrains+MPS+3.3+Download+Page) (currently the 3.3.5 version is available as far as I can tell) and the [71th nightly build of mbeddr](https://github.com/mbeddr/mbeddr.core/releases) (com.mbeddr.allInOne.zip). If you use a different version of mbeddr, you may not find this _Projection_ menu or you may find it as _View_ menu.
 
 ![Projection](https://raw.githubusercontent.com/FTSRG/systems-engineering-notes/master/img/mbeddr/statemachine_projection.png)
 
